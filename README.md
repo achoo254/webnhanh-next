@@ -1,5 +1,7 @@
 # webnhanh-next
 
+> **Đã dừng vận hành từ 29/11/2026.** `webnhanh.hoandat.com` và mọi site `*.hoandat.io.vn` trả `410 Gone`; máy chủ đã gỡ, các workflow CI/deploy đã bỏ. Repo giữ công khai để tham khảo; ai muốn có thể fork và phát triển tiếp theo giấy phép của repo.
+
 **Web Nhanh** (`webnhanh.hoandat.com`): tạo website và đăng ra `https://<tên>.hoandat.io.vn`. Người không rành kỹ
 thuật chọn mẫu và điền form; lập trình viên gán link git công khai hoặc upload zip mã nguồn, hệ thống build và phát
 site tĩnh. Plan: `hoandat-app/plans/dattqh/261028-0944-trang-cua-toi/`.
